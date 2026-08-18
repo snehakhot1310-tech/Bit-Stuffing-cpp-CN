@@ -1,2 +1,2 @@
-# Bit-Stuffing-cpp-CN
+#-cpp-CN
 g++ bit_stuffing.cpp -o bit_stuffing./bit_stuffing
