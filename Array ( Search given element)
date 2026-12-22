@@ -1,0 +1,31 @@
+
+#include<iostream>
+using namespace std;
+int main()
+{
+    int a[5], i, num, found = 0;
+    cout << "Enter 5 elements: ";
+    for(i = 0; i < 5; i++)
+    {
+        cin >> a[i];
+    }
+    cout << "Enter element to search: ";
+    cin >> num;
+    for(i = 0; i < 5; i++)
+    {
+        if(a[i] == num)
+        {
+            found = 1;
+            break;
+        }
+    }
+    if(found == 1)
+    {
+        cout << "Element found";
+    }
+    else
+    {
+        cout << "Element not found";
+    }
+    return 0;
+}
